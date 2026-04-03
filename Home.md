@@ -22,7 +22,6 @@ To start with the project, I need a Local Machine:
 
 ## Status
 Environment fully set up and verified
-
 ## Commands Run
 - Created virtual environment: `python -m venv hpc_env`
 - Activated environment: `hpc_env\Scripts\activate`
@@ -30,5 +29,16 @@ Environment fully set up and verified
     - `pip install numpy`
     - `pip install Pillow`
     - `pip install matplotlib`
-- Verified installation: `python -c "import numpy, PIL, matplotlib; print('All good!')"`
+- Verified installation: `python -c "import numpy, PIL, matplotlib; print('All good!')"` 
+## Git Setup
+- Installed Git 2.53.0.2
+- Configured username and private no-reply email
+- Connected local project folder to GitHub repository
+- Successfully pushed initial commit
+
+## Commands Used
+- `git init`
+- `git branch -M main`
+- `git remote add origin <url>`
+- `git push -u origin main`
 
