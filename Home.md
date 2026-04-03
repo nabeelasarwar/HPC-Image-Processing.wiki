@@ -1,7 +1,7 @@
 - [Setup & Environment](Setup-and-Environment)
 # Phase 1: Setting up Environment:
-To start with the project, I need two environments working together:
-## a) Local Machine: VS Code (for CPU/MPI work — my main editor):
+To start with the project, I need a Local Machine:
+## VS Code (for CPU/MPI work — my main editor):
 
 - OS: Windows
 - Editor: Visual Studio Code
@@ -23,7 +23,12 @@ To start with the project, I need two environments working together:
 ## Status
 Environment fully set up and verified
 
+## Commands Run
+- Created virtual environment: `python -m venv hpc_env`
+- Activated environment: `hpc_env\Scripts\activate`
+- Installed libraries:
+    - `pip install numpy`
+    - `pip install Pillow`
+    - `pip install matplotlib`
+- Verified installation: `python -c "import numpy, PIL, matplotlib; print('All good!')"`
 
-## b) Google Colab (for CUDA/GPU work only):
-Colab gives a free NVIDIA T4 GPU
-I will write my CUDA kernel code there separately, then later integrate.
