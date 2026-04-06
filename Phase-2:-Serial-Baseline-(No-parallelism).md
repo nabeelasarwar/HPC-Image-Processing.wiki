@@ -1,4 +1,3 @@
-[Serial Baseline](Serial-Baseline)
 # Serial Baseline Implementation
 
 ## Purpose
