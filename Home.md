@@ -1,4 +1,5 @@
 - [Setup & Environment](Setup-and-Environment)
+- [Serial Baseline](Serial-Baseline)
 # Phase 1: Setting up Environment:
 To start with the project, I need a Local Machine:
 ## VS Code (for CPU/MPI work — my main editor):
