@@ -23,7 +23,7 @@ A separate profiler.py script was created to profile only the computation functi
 
 ## Key Findings
 
-### Finding 1 — Sobel is the Biggest Bottleneck
+### Finding 1: Sobel is the Biggest Bottleneck
 correlate1d is the core mathematical operation inside 
 the Sobel filter. It runs 4 times (X and Y directions, 
 two passes each) and takes 1.235 seconds total.
@@ -32,13 +32,13 @@ individually and sequentially.
 Conclusion: Move to GPU using CUDA — ideal for 
 massive data parallel pixel operations.
 
-### Finding 2 — Histogram is Second Bottleneck  
+### Finding 2: Histogram is Second Bottleneck  
 numpy histogram takes 1.064 seconds scanning all 
 25 million pixels to count frequency values.
 Conclusion: Parallelize across CPU cores using 
 Numba prange threading.
 
-### Finding 3 — Task Parallelism Opportunity
+### Finding 3: Task Parallelism Opportunity
 Sobel (2.449s) and Histogram (1.281s) are completely 
 independent of each other — neither needs the 
 other's result to run. Currently they run one after 
