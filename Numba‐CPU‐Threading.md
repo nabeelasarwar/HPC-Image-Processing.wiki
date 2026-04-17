@@ -36,13 +36,17 @@ another pixel's result.
    Core 2 reads  histogram[72] = 500
    Core 1 writes histogram[72] = 501
    Core 2 writes histogram[72] = 501
-   Correct answer should be 502!
+   Correct answer should be 502, so it was an overwrite issue i.e. when multiple cores try to update the same histogram bin at the same time they sometimes overwrite each other.
 
 4. Fix Applied — gave each core its own private 
    histogram, then combined results at the end.
    This is called "thread local storage" pattern
    and is a standard solution to race conditions
-   in parallel programming.
+   in parallel programming. In code, I replaced the section:
+<img width="834" height="267" alt="image" src="https://github.com/user-attachments/assets/5a1500b6-263a-4019-a789-e4e28036c801" />
+To this: 
+<img width="795" height="628" alt="image" src="https://github.com/user-attachments/assets/29ec05ea-efb8-49c0-af4d-c9d86b124cff" />
+
 
 ## Results
 
