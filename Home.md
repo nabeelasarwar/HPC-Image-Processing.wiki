@@ -1,5 +1,6 @@
 - [Setup & Environment](Setup-and-Environment)
 - [Serial Baseline](Serial-Baseline)
+- [Numba CPU Threading](Numba-CPU-Threading)
 # Phase 1: Setting up Environment:
 To start with the project, I need a Local Machine:
 ## VS Code (for CPU/MPI work — my main editor):
