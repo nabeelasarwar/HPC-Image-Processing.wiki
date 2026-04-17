@@ -45,7 +45,8 @@ another pixel's result.
    in parallel programming. In code, I replaced the section:
 <img width="834" height="267" alt="image" src="https://github.com/user-attachments/assets/5a1500b6-263a-4019-a789-e4e28036c801" />
 To this: 
-<img width="795" height="628" alt="image" src="https://github.com/user-attachments/assets/29ec05ea-efb8-49c0-af4d-c9d86b124cff" />
+<img width="828" height="737" alt="image" src="https://github.com/user-attachments/assets/1f3b9938-7b89-44fd-a37b-38e11238e011" />
+
 
 
 ## Results
